@@ -1,0 +1,49 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35806.99
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "LunchCouponSystem.Application", "LunchCouponSystem.Application\LunchCouponSystem.Application.csproj", "{E60892D4-6D8D-4A9E-8BBC-7057C8FE3AE6}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "LunchCouponSystem.Domain", "LunchCouponSystem.Domain\LunchCouponSystem.Domain.csproj", "{9D5F0F4C-BE52-45E2-B894-A5501C7B0888}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "LunchCouponSystem.Common", "LunchCouponSystem.Common\LunchCouponSystem.Common.csproj", "{7D4877C2-54A9-41E5-B70B-D53792DDD5DB}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "LunchCouponSystem.Infrastructure", "LunchCouponSystem.Infrastructure\LunchCouponSystem.Infrastructure.csproj", "{9A1219A2-5AC5-4A8F-A24C-091DAC6DC243}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "LunchCouponSystem.Api", "LunchCouponSystem.Api\LunchCouponSystem.Api.csproj", "{C3AAE5E5-CA48-4F48-8545-05F32A3DC05D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E60892D4-6D8D-4A9E-8BBC-7057C8FE3AE6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E60892D4-6D8D-4A9E-8BBC-7057C8FE3AE6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E60892D4-6D8D-4A9E-8BBC-7057C8FE3AE6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E60892D4-6D8D-4A9E-8BBC-7057C8FE3AE6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9D5F0F4C-BE52-45E2-B894-A5501C7B0888}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9D5F0F4C-BE52-45E2-B894-A5501C7B0888}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9D5F0F4C-BE52-45E2-B894-A5501C7B0888}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9D5F0F4C-BE52-45E2-B894-A5501C7B0888}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7D4877C2-54A9-41E5-B70B-D53792DDD5DB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7D4877C2-54A9-41E5-B70B-D53792DDD5DB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7D4877C2-54A9-41E5-B70B-D53792DDD5DB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7D4877C2-54A9-41E5-B70B-D53792DDD5DB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9A1219A2-5AC5-4A8F-A24C-091DAC6DC243}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9A1219A2-5AC5-4A8F-A24C-091DAC6DC243}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9A1219A2-5AC5-4A8F-A24C-091DAC6DC243}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9A1219A2-5AC5-4A8F-A24C-091DAC6DC243}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C3AAE5E5-CA48-4F48-8545-05F32A3DC05D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C3AAE5E5-CA48-4F48-8545-05F32A3DC05D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C3AAE5E5-CA48-4F48-8545-05F32A3DC05D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C3AAE5E5-CA48-4F48-8545-05F32A3DC05D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4AEB2B52-6DBD-4E78-9E54-165A69AFDAB2}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,35 @@
+name: .NET Build and Deploy
+
+on:
+  push:
+    branches: [ "main" ]
+  workflow_dispatch: 
+jobs:
+  build:
+    runs-on: kibrit-dev
+    container:
+      image: mcr.microsoft.com/dotnet/sdk:6.0
+    environment: Production
+    
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v4
+
+    - name: Display .NET version
+      run: dotnet --version
+
+    - name: Build and publish
+      run: dotnet publish -c Release -o publish
+
+    - name: Install sshpass
+      run:  apt-get update -y && apt-get install -y -qq sshpass
+
+    - name: Deploy to server
+      env:
+        SSH_PASS: ${{ secrets.SERVER_PASSWORD }} 
+        SSH_HOST: ${{ secrets.SERVER_HOST }}
+        SSH_USER: ${{ secrets.SERVER_ROOT }}
+        REMOTE_PATH: ${{vars.REMOTE_PATH}}
+      run: |
+        sshpass -p "$SSH_PASS" scp -o StrictHostKeyChecking=no -r ./publish/* $SSH_USER@$SSH_HOST:$REMOTE_PATH
+        sshpass -p "$SSH_PASS" ssh -o StrictHostKeyChecking=no $SSH_USER@$SSH_HOST 'echo ${{ secrets.SERVER_PASSWORD }} | sudo -S systemctl restart ${{ vars.SERVICE_NAME }}'
